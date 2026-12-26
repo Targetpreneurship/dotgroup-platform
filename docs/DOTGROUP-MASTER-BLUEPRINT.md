@@ -165,6 +165,8 @@ Core rules:
 - Row Level Security is used as defence in depth, not as a replacement for application-level authorisation.
 - The design supports new services, new tables, partitioning, archival and read scaling without requiring a complete rebuild.
 
+The central database also includes a reusable worldwide cascading geographical location system for registration and all services, documented in `docs/GEOGRAPHICAL-LOCATION-SYSTEM.md`. It supports country-specific administrative hierarchies, cascading searchable dropdowns, data sources, verification and import processes. No geographical dataset is imported in Stage 1; worldwide coverage is not claimed.
+
 Full details, table inventory, access rules and growth path are in `docs/CENTRAL-DATABASE-DESIGN.md`.
 
 ---
@@ -358,6 +360,7 @@ The detailed roadmap, exit criteria, testing approach, risks and approval gates 
 6. Decide how homepage login/registration entry points behave before the central identity service is available.
 7. Provide the original DOTGROUP logo asset for final branding.
 8. Confirm whether any additional services, domains or partner integrations are in scope for Stage 1 review.
+9. Confirm geographical data sources, licenses and the first import scope for the location system.
 
 ---
 

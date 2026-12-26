@@ -18,6 +18,7 @@ DOTGROUP is planned as one connected ecosystem: one central platform, one shared
 | [DOTGROUP Master Blueprint](docs/DOTGROUP-MASTER-BLUEPRINT.md) | Master architecture, identity/organisation, domains, database, authentication, administration, DoBot, integration, security and roadmap summary. |
 | [Domain and Service Map](docs/DOMAIN-AND-SERVICE-MAP.md) | Planned service and infrastructure hostnames, working scopes, naming rules and DNS/deployment governance. |
 | [Central Database Design](docs/CENTRAL-DATABASE-DESIGN.md) | Central database foundation, schemas, core identity/platform data, data boundaries, Row Level Security, events, backups and growth path. |
+| [Geographical Location System](docs/GEOGRAPHICAL-LOCATION-SYSTEM.md) | Worldwide cascading geographical location system for registration and all services: countries, administrative divisions, places, data sources, verification, import process and testing. |
 | [DoBot Future Architecture](docs/DOBOT-FUTURE-ARCHITECTURE.md) | One unified DoBot system, its eight specialised assistants, memory, knowledge, tools, guardrails, future data model and integration points. |
 | [Security and Data Protection](docs/SECURITY-AND-DATA-PROTECTION.md) | Authentication, authorization, data protection, administrative security, audit, resilience, incident response and assurance. |
 | [Platform and Service Integration](docs/PLATFORM-AND-SERVICE-INTEGRATION.md) | Platform layers, API/event patterns, data ownership, integration flows, contracts and operations. |

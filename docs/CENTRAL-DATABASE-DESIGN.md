@@ -43,6 +43,7 @@ Proposed schema map:
 | `docart` | DOCART domain data | Artists/sellers, artworks, listings, transactions where enabled and moderation records |
 | `dohost` | DoHost domain data | Hosting accounts, plans, resources, usage/deployment records and related data |
 | `dobot` | Future DoBot data | Assistant definitions, conversations, messages, memory, tool calls, evaluations and policy records. Not created or used in Stage 1. |
+| `geo` | Geographical location data | Countries, administrative division types, administrative divisions, places, data sources, verification and import history. See `docs/GEOGRAPHICAL-LOCATION-SYSTEM.md`. |
 
 Service schemas are created when each service reaches its build stage. The schema names are planning names and may be refined during implementation. The central identity and platform schemas are the long-lived foundation.
 
@@ -88,6 +89,18 @@ Design notes:
 - A member is an account, not automatically a person in every possible context. Future models for businesses, organisations or household accounts must be explicit and must not silently break the one-account-per-member assumption.
 - Display name and handle are mutable; the stable identifier is not.
 - The identity service owns this table. Member-facing services should not modify identity lifecycle fields.
+
+### 3.1a Geographical location system
+
+The central database also includes a reusable worldwide cascading geographical location system for registration and all services. It is documented in detail in `docs/GEOGRAPHICAL-LOCATION-SYSTEM.md`. Summary:
+
+- Countries, administrative division types, administrative divisions, places, data sources, verification history and import runs.
+- Every administrative division has a unique identifier and a parent relationship where applicable.
+- Member profiles store country ID, deepest administrative division ID, optional place ID, location path and verification metadata.
+- Different countries can have different administrative depths; structures are data-driven, not hard-coded.
+- No geographical dataset is imported in Stage 1; worldwide coverage is not claimed.
+
+---
 
 ### 3.2 Contact identities
 
