@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DOTGROUP — One connected digital ecosystem</title>
+  <meta name="description" content="DOTGROUP is building one connected digital ecosystem with a central platform, shared member identity, one shared database foundation and a future unified DoBot AI system. Explore DoSpace, Do Web, DOTGROUP TV and more.">
+  <meta name="theme-color" content="#0b5fff">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DOTGROUP — One connected digital ecosystem">
+  <meta property="og:description" content="One central platform. One shared identity. Many connected services. One unified DoBot future.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader__inner">
+      <img class="loader__logo" src="assets/logo-placeholder.svg" alt="" width="76" height="76">
+      <p class="loader__brand">DOTGROUP</p>
+      <p class="loader__status">Preparing the ecosystem</p>
+      <div class="loader__bar" aria-hidden="true"><span></span></div>
+      <p class="loader__note">Logo placeholder — original asset pending</p>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="DOTGROUP home">
+        <img src="assets/logo-placeholder.svg" alt="DOTGROUP logo placeholder" width="40" height="40">
+        <span class="brand__name">DOTGROUP</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#dospace">DoSpace</a></li>
+          <li><a href="#doweb">Do Web</a></li>
+          <li><a href="#tv">TV</a></li>
+          <li><a href="#dobot">DoBot</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--small" href="#membership">Login</a>
+        <a class="btn btn--primary btn--small" href="#membership">Register</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu">
+          <span class="menu-toggle__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+      <div class="container mobile-nav__inner">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#dospace">DoSpace</a></li>
+          <li><a href="#doweb">Do Web</a></li>
+          <li><a href="#tv">DOTGROUP TV</a></li>
+          <li><a href="#dobot">DoBot</a></li>
+          <li><a href="#announcements">Announcements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav__actions">
+          <a class="btn btn--ghost" href="#membership">Login</a>
+          <a class="btn btn--primary" href="#membership">Register</a>
+        </div>
+        <p class="mobile-nav__note">One central identity. No separate service registrations.</p>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="pill"><span class="pill__dot" aria-hidden="true"></span> One DOTGROUP. One connected future.</p>
+          <h1 id="hero-title">One platform. One identity. Many connected services.</h1>
+          <p class="hero__lead">DOTGROUP is building a unified digital ecosystem where members register once, access the services they are authorised for, and benefit from a shared platform, a shared database foundation and a future unified DoBot AI system.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#services">Explore the platform</a>
+            <a class="btn btn--ghost" href="#membership">Member access</a>
+          </div>
+          <p class="hero__note">Stage 2 preview · Original logo pending · Live launch pending approval</p>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card__top">
+              <span class="status-dot"></span>
+              <span>DOTGROUP PLATFORM</span>
+              <span class="hero-card__stage">Foundation design</span>
+            </div>
+
+            <div class="hero-globe">
+              <svg viewBox="0 0 320 320" role="img" aria-label="Abstract DOTGROUP globe connected to service nodes">
+                <defs>
+                  <radialGradient id="globeFill" cx="35%" cy="30%" r="75%">
+                    <stop offset="0%" stop-color="#e8f1ff"></stop>
+                    <stop offset="100%" stop-color="#b9d6ff"></stop>
+                  </radialGradient>
+                  <linearGradient id="arcFill" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0b5fff"></stop>
+                    <stop offset="100%" stop-color="#e1251b"></stop>
+                  </linearGradient>
+                </defs>
+                <circle cx="160" cy="160" r="112" fill="url(#globeFill)" stroke="#0b5fff" stroke-width="2"></circle>
+                <ellipse cx="160" cy="160" rx="46" ry="112" fill="none" stroke="#0b4f9f" stroke-width="1.5" opacity=".45"></ellipse>
+                <ellipse cx="160" cy="160" rx="92" ry="40" fill="none" stroke="#0b4f9f" stroke-width="1.5" opacity=".35"></ellipse>
+                <path d="M48 160h224" stroke="#0b4f9f" stroke-width="1.5" opacity=".35"></path>
+                <path d="M160 48v224" stroke="#0b4f9f" stroke-width="1.5" opacity=".25"></path>
+                <path d="M58 246c38-24 76-24 114 0 30 18 64 18 94 0" fill="none" stroke="url(#arcFill)" stroke-width="5" stroke-linecap="round"></path>
+                <path d="M232 236l14 14-14 14" fill="none" stroke="#e1251b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <circle cx="72" cy="104" r="7" fill="#ffffff" stroke="#0b5fff" stroke-width="3"></circle>
+                <circle cx="252" cy="112" r="6" fill="#ffffff" stroke="#e1251b" stroke-width="3"></circle>
+                <circle cx="238" cy="220" r="5" fill="#ffffff" stroke="#0b4f9f" stroke-width="3"></circle>
+              </svg>
+            </div>
+
+            <div class="hero-chip hero-chip--one">One account</div>
+            <div class="hero-chip hero-chip--many">Many services</div>
+            <div class="hero-chip hero-chip--bot">DoBot future</div>
+
+            <div class="hero-card__bottom">
+              <span>One identity</span>
+              <span>One platform</span>
+              <span>Many services</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">About DOTGROUP</p>
+          <h2 id="about-title">One ecosystem, built to connect.</h2>
+          <p class="section__lead">DOTGROUP brings shared platform capabilities and focused services under one brand. Members should not need separate accounts for every service. The platform provides the identity, access, integration, data and security foundation; services provide focused experiences.</p>
+          <p class="section__lead">DoBot is planned as one unified AI system within that ecosystem, with specialised assistants for guidance, learning, business, creator, support, wallet, earning and developer needs. It is a future stage, not a parallel product.</p>
+        </div>
+
+        <div class="mission-grid">
+          <div class="mission-card reveal">
+            <p class="label">Mission</p>
+            <blockquote>DOTGROUP connects people and opportunities through a shared digital ecosystem of connected services, built on one trusted platform.</blockquote>
+          </div>
+          <div class="mission-card mission-card--motto reveal">
+            <p class="label">Motto</p>
+            <p class="motto">ONE DOTGROUP.<br>ONE FUTURE.</p>
+          </div>
+        </div>
+
+        <div class="principles">
+          <article class="principle reveal">
+            <span class="principle__num">01</span>
+            <h3>Register once</h3>
+            <p>One central identity and one login experience for authorized services.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">02</span>
+            <h3>One shared foundation</h3>
+            <p>A shared platform, data architecture and security model for connected services.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">03</span>
+            <h3>Many connected services</h3>
+            <p>Focused experiences for work, learning, community, media, creativity and hosting.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">04</span>
+            <h3>One DoBot future</h3>
+            <p>A unified AI system with specialised assistants, not independent bots.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Services &amp; platform</p>
+          <h2 id="services-title">A platform for many journeys.</h2>
+          <p class="section__lead">The ecosystem is designed around shared capabilities and focused service experiences. Stage labels show the current development sequence.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">P</span>
+            <h3>Platform</h3>
+            <p>Shared identity, access, integration, notifications, knowledge, audit and security foundation.</p>
+            <span class="stage-badge">Foundation</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">DS</span>
+            <h3>DoSpace</h3>
+            <p>A member workspace for profile, preferences, saved content and a service-facing dashboard.</p>
+            <span class="stage-badge">Stage 3</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">DW</span>
+            <h3>Do Web</h3>
+            <p>A web creation and management platform for building and managing web experiences.</p>
+            <span class="stage-badge">Stage 4</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">DC</span>
+            <h3>DoChat</h3>
+            <p>Messaging and chat for members and supported contexts.</p>
+            <span class="stage-badge">Stage 5</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">C</span>
+            <h3>DoCommunity</h3>
+            <p>Communities, groups, discussion and member participation.</p>
+            <span class="stage-badge">Stage 5</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">L</span>
+            <h3>DoLearn</h3>
+            <p>Courses, learning paths, lessons, progress and assessments.</p>
+            <span class="stage-badge">Stage 5</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">TV</span>
+            <h3>DOTGROUP TV</h3>
+            <p>Video streaming and curated/original content.</p>
+            <span class="stage-badge">Stage 5</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">ART</span>
+            <h3>DOCART</h3>
+            <p>An art and creative marketplace for artists, works and discovery.</p>
+            <span class="stage-badge">Stage 5</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tile" aria-hidden="true">HOST</span>
+            <h3>DoHost</h3>
+            <p>Hosting and infrastructure services for members and businesses.</p>
+            <span class="stage-badge">Stage 5</span>
+          </article>
+
+          <article class="service-card service-card--bot reveal">
+            <span class="service-card__tile" aria-hidden="true">AI</span>
+            <h3>DoBot</h3>
+            <p>One unified AI system with specialised assistants, memory, knowledge and tool access.</p>
+            <span class="stage-badge">Stage 6</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature feature--dospace" id="dospace" aria-labelledby="dospace-title">
+      <div class="container feature__inner">
+        <div class="feature__content reveal">
+          <p class="eyebrow eyebrow--light">DoSpace · Stage 3</p>
+          <h2 id="dospace-title">A member’s digital home.</h2>
+          <p class="feature__lead">DoSpace is planned as a personal workspace where members can manage their profile, preferences, saved content and a service-facing dashboard. It will be the first planned consumer service built on the central identity and database foundation.</p>
+          <ul class="feature__list">
+            <li>One central account across authorized services.</li>
+            <li>A personal workspace and dashboard.</li>
+            <li>Profile, preferences and saved content.</li>
+            <li>A path to connected DOTGROUP services.</li>
+          </ul>
+          <a class="btn btn--light" href="#membership">Member access</a>
+        </div>
+        <div class="feature__visual reveal">
+          <div class="mockup">
+            <div class="mockup__bar">
+              <span class="mockup__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mockup__url">dospace.dotgroup.top</span>
+            </div>
+            <div class="mockup__body">
+              <aside class="mockup__side" aria-hidden="true">
+                <span class="mockup__side-logo"></span>
+                <i></i><i></i><i></i><i></i>
+              </aside>
+              <div class="mockup__main">
+                <div class="mockup__heading" aria-hidden="true"><span></span><span></span></div>
+                <div class="mockup__cards" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="mockup__lines" aria-hidden="true"><b></b><b></b><b></b></div>
+              </div>
+            </div>
+          </div>
+          <p class="visual-caption">Illustrative DoSpace workspace preview — not yet built.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature feature--doweb" id="doweb" aria-labelledby="doweb-title">
+      <div class="container feature__inner feature__inner--reverse">
+        <div class="feature__content reveal">
+          <p class="eyebrow eyebrow--light">Do Web · Stage 4</p>
+          <h2 id="doweb-title">Build, manage and grow your web presence.</h2>
+          <p class="feature__lead">Do Web is planned as a web creation and management platform for building, publishing and managing web experiences. Final scope and workflows will be confirmed during Stage 4.</p>
+          <ul class="feature__list">
+            <li>Web creation and management tools.</li>
+            <li>Content, page and publication workflows.</li>
+            <li>Integration with the shared platform and member identity.</li>
+            <li>Member and business use cases, subject to final product definition.</li>
+          </ul>
+          <a class="btn btn--light" href="#membership">Member access</a>
+        </div>
+        <div class="feature__visual reveal">
+          <div class="browser-mockup">
+            <div class="browser-mockup__bar">
+              <span class="mockup__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mockup__url">doweb.dotgroup.top</span>
+            </div>
+            <div class="browser-mockup__body">
+              <div class="canvas-ui" aria-hidden="true">
+                <div class="canvas-ui__top">
+                  <span class="canvas-ui__brand"></span>
+                  <span class="canvas-ui__nav"><i></i><i></i><i></i></span>
+                  <span class="canvas-ui__button"></span>
+                </div>
+                <div class="canvas-ui__hero">
+                  <span class="canvas-ui__line canvas-ui__line--lg"></span>
+                  <span class="canvas-ui__line"></span>
+                  <span class="canvas-ui__line canvas-ui__line--short"></span>
+                  <span class="canvas-ui__cta"></span>
+                </div>
+                <div class="canvas-ui__cards"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+          <p class="visual-caption">Illustrative Do Web preview — not yet built.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature feature--tv" id="tv" aria-labelledby="tv-title">
+      <div class="container feature__inner">
+        <div class="feature__content reveal">
+          <p class="eyebrow eyebrow--light">DOTGROUP TV · Stage 5</p>
+          <h2 id="tv-title">Video and curated content, one place.</h2>
+          <p class="feature__lead">DOTGROUP TV is planned for video streaming and curated/original content. Media storage, licensing, playback rights and streaming requirements will need separate review before launch.</p>
+          <ul class="feature__list">
+            <li>Video and curated content experiences.</li>
+            <li>Channels/programmes and discovery.</li>
+            <li>Member accounts where required.</li>
+            <li>Rights, licensing and media infrastructure review.</li>
+          </ul>
+          <a class="btn btn--light" href="#membership">Member access</a>
+        </div>
+        <div class="feature__visual reveal">
+          <div class="player-mockup">
+            <div class="player-mockup__screen" aria-hidden="true">
+              <div class="player-mockup__glow"></div>
+              <div class="player-mockup__play">▶</div>
+              <div class="player-mockup__meta">
+                <span>Curated DOTGROUP content</span>
+                <small>Placeholder preview</small>
+              </div>
+            </div>
+            <div class="player-mockup__footer">
+              <span class="player-mockup__title">DOTGROUP TV</span>
+              <span class="player-mockup__time">00:00</span>
+            </div>
+          </div>
+          <p class="visual-caption">Illustrative DOTGROUP TV preview — not yet built.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="dobot-section" id="dobot" aria-labelledby="dobot-title">
+      <div class="container">
+        <div class="dobot-section__head reveal">
+          <p class="eyebrow eyebrow--light">DoBot · Stage 6</p>
+          <h2 id="dobot-title">One unified DoBot. Many specialised assistants.</h2>
+          <p class="section__lead section__lead--light">DoBot is planned as one DOTGROUP AI system with a shared orchestrator, assistant registry, memory, knowledge retrieval, tool access and guardrails. Its assistants are capabilities within that system, not independent bots.</p>
+        </div>
+
+        <div class="assistant-grid">
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">G</span>
+            <h3>DoBot Guide</h3>
+            <p>Onboarding, navigation and product guidance.</p>
+          </article>
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">E</span>
+            <h3>DoBot Earn</h3>
+            <p>Earning, rewards and opportunity guidance.</p>
+          </article>
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">B</span>
+            <h3>DoBot Business</h3>
+            <p>Business, creator and operational guidance.</p>
+          </article>
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">C</span>
+            <h3>DoBot Creator</h3>
+            <p>Creator workflow and content guidance.</p>
+          </article>
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">L</span>
+            <h3>DoBot Learn</h3>
+            <p>Learning guidance and educational support.</p>
+          </article>
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">S</span>
+            <h3>DoBot Support</h3>
+            <p>Troubleshooting and member support.</p>
+          </article>
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">W</span>
+            <h3>DoBot Wallet</h3>
+            <p>Wallet and financial-information guidance.</p>
+          </article>
+          <article class="assistant-card reveal">
+            <span class="assistant-card__mark" aria-hidden="true">D</span>
+            <h3>DoBot Developer</h3>
+            <p>Developer docs, integration and debugging guidance.</p>
+          </article>
+        </div>
+
+        <div class="dobot-section__foot reveal">
+          <p><strong>One system. One identity. Scoped tools.</strong> DoBot will use the central identity, entitlements, approved service APIs, approved knowledge and audit controls.</p>
+          <p class="muted-light">Stage 6 — architecture and integration points are documented. Full DoBot development begins later, after the platform foundation and priority services. Financial/wallet actions require explicit approval and approved flows.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="announcements section" id="announcements" aria-labelledby="announcements-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Announcements</p>
+          <h2 id="announcements-title">News and updates.</h2>
+          <p class="section__lead">Official announcements will be published here as the ecosystem develops.</p>
+        </div>
+
+        <div class="announcement-grid">
+          <article class="announcement-card announcement-card--feature reveal">
+            <span class="announcement-card__tag">Platform update</span>
+            <h3>Preparing the official foundation.</h3>
+            <p>DOTGROUP is preparing its official homepage and central platform foundation. More details will follow as the build and review process progresses.</p>
+            <span class="announcement-card__date">To be announced</span>
+          </article>
+          <article class="announcement-card reveal">
+            <span class="announcement-card__tag">DoSpace preview</span>
+            <h3>A member workspace is planned.</h3>
+            <p>DoSpace is planned as a personal member workspace, following the official homepage and the central foundation work.</p>
+            <span class="announcement-card__date">Stage 3 planned</span>
+          </article>
+          <article class="announcement-card reveal">
+            <span class="announcement-card__tag">Community updates</span>
+            <h3>Updates as the ecosystem evolves.</h3>
+            <p>Community, service and ecosystem updates will be shared here once they are approved for publication.</p>
+            <span class="announcement-card__date">To be announced</span>
+          </article>
+        </div>
+        <p class="preview-note reveal">This is a preview build. Official announcements will appear on the live site.</p>
+      </div>
+    </section>
+
+    <section class="membership-section" id="membership" aria-labelledby="membership-title">
+      <div class="container">
+        <div class="membership-panel reveal">
+          <div class="membership-panel__head">
+            <p class="eyebrow eyebrow--light">Member access</p>
+            <h2 id="membership-title">One account. One central identity.</h2>
+            <p class="section__lead section__lead--light">DOTGROUP uses one central identity. Login and registration will be provided through the central identity service, not separate service sign-ups. This preview does not collect passwords or personal credentials.</p>
+          </div>
+
+          <div class="membership-cards">
+            <div class="membership-card">
+              <span class="membership-card__icon" aria-hidden="true">↳</span>
+              <h3>Login</h3>
+              <p>Access an existing DOTGROUP account when the central identity service is available.</p>
+              <span class="stage-badge stage-badge--light">Coming soon</span>
+            </div>
+            <div class="membership-card">
+              <span class="membership-card__icon" aria-hidden="true">◎</span>
+              <h3>Create account</h3>
+              <p>Register once and access the DOTGROUP services you are authorised for.</p>
+              <span class="stage-badge stage-badge--light">Coming soon</span>
+            </div>
+          </div>
+
+          <div class="membership-expects">
+            <h3>What to expect</h3>
+            <ul>
+              <li>Secure sign-in and session handling.</li>
+              <li>MFA options where appropriate.</li>
+              <li>A central profile and preferences.</li>
+              <li>Service entitlements and shared notifications.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Contact DOTGROUP.</h2>
+          <p class="section__lead">For official contact details, partnership or media enquiries, use the approved contact channels. This preview uses placeholders until details are confirmed.</p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <span class="contact-card__icon" aria-hidden="true">@</span>
+            <h3>Email</h3>
+            <p>[Official contact email pending]</p>
+          </article>
+          <article class="contact-card reveal">
+            <span class="contact-card__icon" aria-hidden="true">☎</span>
+            <h3>Phone</h3>
+            <p>[Official phone pending]</p>
+          </article>
+          <article class="contact-card reveal">
+            <span class="contact-card__icon" aria-hidden="true">⌂</span>
+            <h3>Office</h3>
+            <p>[Office/location pending]</p>
+          </article>
+        </div>
+        <p class="preview-note reveal">Please do not send sensitive personal, financial or security details through this preview.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="#top" aria-label="DOTGROUP home">
+            <img src="assets/logo-placeholder.svg" alt="DOTGROUP logo placeholder" width="40" height="40">
+            <span class="brand__name">DOTGROUP</span>
+          </a>
+          <p>One connected digital ecosystem: one central platform, one shared member identity, one shared database foundation and one unified DoBot future.</p>
+        </div>
+
+        <div class="footer__col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#dospace">DoSpace</a></li>
+            <li><a href="#doweb">Do Web</a></li>
+            <li><a href="#tv">DOTGROUP TV</a></li>
+            <li><a href="#dobot">DoBot</a></li>
+            <li><a href="#services">All services</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Platform</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#announcements">Announcements</a></li>
+            <li><a href="#membership">Member access</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Status</h3>
+          <ul class="footer__status">
+            <li>Stage 2 homepage preview</li>
+            <li>Logo placeholder — original asset pending</li>
+            <li>Live DNS/deployment pending approval</li>
+            <li>Not a live service</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> DOTGROUP. All rights reserved.</p>
+        <p class="footer__legal">Privacy and terms will be published before launch. This is a local preview build, not a deployed production site.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
